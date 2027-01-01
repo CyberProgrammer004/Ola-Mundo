@@ -8,5 +8,4 @@ Preticando, procurando mais informacao, "masterizando" HTML
 inicio do aprendizado para o mundo da programacao web.
 mais uma feramenta do mundo da programacao adicionada.
 Criar optimizar desenvolver e executar[CODE].
-Preparing to the programing world.
-1
+Preparing to the programing world. 2
